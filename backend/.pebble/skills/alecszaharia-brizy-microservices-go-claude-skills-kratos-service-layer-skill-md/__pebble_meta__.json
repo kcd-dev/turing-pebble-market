@@ -1,0 +1,11 @@
+{
+  "manifest": {
+    "name": "kratos-service-layer",
+    "version": "1.0.0",
+    "description": "Generates gRPC/HTTP service handlers for go-kratos microservices. Creates service structs, handler methods, and integrates with protobuf definitions. Use when implementing service layer for kratos services.",
+    "author": "alecszaharia"
+  },
+  "packed_at": "2026-01-24T09:42:47.007Z",
+  "file_count": 1,
+  "total_size": 2617
+}

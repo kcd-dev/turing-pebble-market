@@ -1,0 +1,15 @@
+pebble.tap365.org, pebble.aihang365.com {
+	# API reverse proxy
+	@api path /api /api/*
+	handle @api {
+		reverse_proxy localhost:8007
+	}
+
+	# Static files + SPA fallback
+	handle {
+		root * ./frontend/dist
+		encode gzip
+		try_files {path} /index.html
+		file_server
+	}
+}

@@ -1,0 +1,17 @@
+# systemd service snapshot (sanitized)
+[Unit]
+Description=Pebble dedicated Redis
+After=network.target
+
+[Service]
+Type=notify
+ExecStart=/usr/bin/redis-server ./redis.conf --supervised systemd --daemonize no
+TimeoutStopSec=20
+Restart=always
+User=root
+Group=root
+RuntimeDirectory=pebble-redis
+RuntimeDirectoryMode=0755
+
+[Install]
+WantedBy=multi-user.target

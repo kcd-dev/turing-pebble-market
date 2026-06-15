@@ -1,0 +1,12 @@
+● pebble-redis.service - Pebble dedicated Redis
+     Loaded: loaded (systemd service snapshot; enabled)
+     Active: active (running)
+   Main PID: [redacted] (redis-server)
+     Status: "Ready to accept connections"
+      Tasks: [redacted]
+     Memory: [redacted]
+     CGroup: /system.slice/pebble-redis.service
+             └─[redacted] /usr/bin/redis-server 127.0.0.1:6387
+
+May 24 11:19:56 systemd[1]: Starting Pebble dedicated Redis...
+May 24 11:19:56 systemd[1]: Started Pebble dedicated Redis.

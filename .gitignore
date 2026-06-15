@@ -1,0 +1,30 @@
+# dependencies
+node_modules/
+
+# env / secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# build outputs
+frontend/dist/
+dist/
+build/
+
+# runtime / logs
+*.log
+*.pid
+.pm2/
+redis/data/
+*.rdb
+*.aof
+
+# local/editor
+.DS_Store
+.vscode/
+.idea/
+
+# safe archive, never commit
+.trash/
